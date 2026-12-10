@@ -1,0 +1,222 @@
+{
+  "name": "MetricEnvelope",
+  "state": "COMPLETE",
+  "address": "0x32053a30bb6602A0e623c6d27127795edA5930cd",
+  "contractUrl": "https://explorer-studio-dev.genlayer.com/address/0x32053a30bb6602A0e623c6d27127795edA5930cd",
+  "sourceSha256": "88746ef3e73580a36530ae61411b493b2e621491519907122048650e574227ed",
+  "sourceFile": "metricenvelope/MetricEnvelope.py",
+  "deploymentTxHash": "0x50a6d12ebd62dae4f24cf04a46ec9b6c3676cab609d4e132cc7a7d43c627d177",
+  "isolatedTestOwner": "0x0D3D3f04be64dD200A640Fa468ed0cD45cb6a0c7",
+  "deployedSourceVerified": true,
+  "transactions": {
+    "deployment": {
+      "hash": "0x50a6d12ebd62dae4f24cf04a46ec9b6c3676cab609d4e132cc7a7d43c627d177",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x50a6d12ebd62dae4f24cf04a46ec9b6c3676cab609d4e132cc7a7d43c627d177"
+    },
+    "open": {
+      "hash": "0xa2ec8b01c16415567bcd7fa3cc1ccbf1b2986d2b6795cc365b44ed1e44031702",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0xa2ec8b01c16415567bcd7fa3cc1ccbf1b2986d2b6795cc365b44ed1e44031702",
+      "consensusAccepted": true
+    },
+    "assess": {
+      "hash": "0x45f0b23d720a3e34fd64329193765c2b76da82aa1096b164fd19527b50bd56e5",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x45f0b23d720a3e34fd64329193765c2b76da82aa1096b164fd19527b50bd56e5",
+      "consensusAccepted": true,
+      "successful": true,
+      "status": "FINALIZED",
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE"
+    },
+    "consume": {
+      "hash": "0x502d3cb9b74b7166823b39c5150763ddf80003054070b709b86aadd8dd605501",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x502d3cb9b74b7166823b39c5150763ddf80003054070b709b86aadd8dd605501",
+      "consensusAccepted": true,
+      "successful": true,
+      "status": "FINALIZED",
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE"
+    }
+  },
+  "assessment": {
+    "attempts": 1,
+    "case_hash": "8d1bf2f2681bfbebc6278dcc35a80ef072707fd1efc11f1be1fc0689283be1ce",
+    "consumed": false,
+    "locked": {
+      "context": "Synthetic service X, workload W, observation window T. Both supplied records constrain this same exact p95 quantity, not separate samples.",
+      "id": 0,
+      "metric": "Service X p95 request latency",
+      "owner": "0x0d3d3f04be64dd200a640fa468ed0cd45cb6a0c7",
+      "reports": [
+        {
+          "lower": 20,
+          "name": "A",
+          "text": "Synthetic constraint on service X p95 latency for workload W and observation window T. This is a closed interval constraint on the same exact quantity as record B.",
+          "unit": "ms",
+          "upper": 30
+        },
+        {
+          "lower": 25000,
+          "name": "B",
+          "text": "Synthetic constraint on service X p95 latency for workload W and observation window T. This is a closed interval constraint on the same exact quantity as record A.",
+          "unit": "us",
+          "upper": 35000
+        }
+      ],
+      "threshold_us": 30000
+    },
+    "receipt": {
+      "attempt": 1,
+      "case_hash": "8d1bf2f2681bfbebc6278dcc35a80ef072707fd1efc11f1be1fc0689283be1ce",
+      "decision": "CERTIFIED",
+      "inspected_bytes": 1953,
+      "model": {
+        "labels": [
+          "MATCH",
+          "MATCH"
+        ],
+        "whole_set": "COMPLETE"
+      },
+      "numeric": {
+        "conflict_pair": null,
+        "converted": [
+          {
+            "factor_to_us": 1000,
+            "lower_us": 20000,
+            "name": "A",
+            "report_index": 0,
+            "upper_us": 30000
+          },
+          {
+            "factor_to_us": 1,
+            "lower_us": 25000,
+            "name": "B",
+            "report_index": 1,
+            "upper_us": 35000
+          }
+        ],
+        "intersection_us": [
+          25000,
+          30000
+        ],
+        "threshold_result": "PASSES"
+      },
+      "prompt_hash": "60088033932008dfe77da876767bbd586a91ecdcd225e809f776ef04e7a3f578",
+      "schema": "metricenvelope-v1",
+      "truncated": false
+    },
+    "receipt_hash": "548702f691d9b9cf330112f8a70ca4bfa8c1ab42dbf50d4204c9d428b2db3107",
+    "status": "CERTIFIED"
+  },
+  "finalState": {
+    "attempts": 1,
+    "case_hash": "8d1bf2f2681bfbebc6278dcc35a80ef072707fd1efc11f1be1fc0689283be1ce",
+    "consumed": true,
+    "locked": {
+      "context": "Synthetic service X, workload W, observation window T. Both supplied records constrain this same exact p95 quantity, not separate samples.",
+      "id": 0,
+      "metric": "Service X p95 request latency",
+      "owner": "0x0d3d3f04be64dd200a640fa468ed0cd45cb6a0c7",
+      "reports": [
+        {
+          "lower": 20,
+          "name": "A",
+          "text": "Synthetic constraint on service X p95 latency for workload W and observation window T. This is a closed interval constraint on the same exact quantity as record B.",
+          "unit": "ms",
+          "upper": 30
+        },
+        {
+          "lower": 25000,
+          "name": "B",
+          "text": "Synthetic constraint on service X p95 latency for workload W and observation window T. This is a closed interval constraint on the same exact quantity as record A.",
+          "unit": "us",
+          "upper": 35000
+        }
+      ],
+      "threshold_us": 30000
+    },
+    "receipt": {
+      "attempt": 1,
+      "case_hash": "8d1bf2f2681bfbebc6278dcc35a80ef072707fd1efc11f1be1fc0689283be1ce",
+      "decision": "CERTIFIED",
+      "inspected_bytes": 1953,
+      "model": {
+        "labels": [
+          "MATCH",
+          "MATCH"
+        ],
+        "whole_set": "COMPLETE"
+      },
+      "numeric": {
+        "conflict_pair": null,
+        "converted": [
+          {
+            "factor_to_us": 1000,
+            "lower_us": 20000,
+            "name": "A",
+            "report_index": 0,
+            "upper_us": 30000
+          },
+          {
+            "factor_to_us": 1,
+            "lower_us": 25000,
+            "name": "B",
+            "report_index": 1,
+            "upper_us": 35000
+          }
+        ],
+        "intersection_us": [
+          25000,
+          30000
+        ],
+        "threshold_result": "PASSES"
+      },
+      "prompt_hash": "60088033932008dfe77da876767bbd586a91ecdcd225e809f776ef04e7a3f578",
+      "schema": "metricenvelope-v1",
+      "truncated": false
+    },
+    "receipt_hash": "548702f691d9b9cf330112f8a70ca4bfa8c1ab42dbf50d4204c9d428b2db3107",
+    "status": "CONSUMED"
+  },
+  "certificate": {
+    "case_hash": "8d1bf2f2681bfbebc6278dcc35a80ef072707fd1efc11f1be1fc0689283be1ce",
+    "case_id": 0,
+    "numeric": {
+      "conflict_pair": null,
+      "converted": [
+        {
+          "factor_to_us": 1000,
+          "lower_us": 20000,
+          "name": "A",
+          "report_index": 0,
+          "upper_us": 30000
+        },
+        {
+          "factor_to_us": 1,
+          "lower_us": 25000,
+          "name": "B",
+          "report_index": 1,
+          "upper_us": 35000
+        }
+      ],
+      "intersection_us": [
+        25000,
+        30000
+      ],
+      "threshold_result": "PASSES"
+    },
+    "owner": "0x0d3d3f04be64dd200a640fa468ed0cd45cb6a0c7",
+    "receipt_hash": "548702f691d9b9cf330112f8a70ca4bfa8c1ab42dbf50d4204c9d428b2db3107",
+    "threshold_us": 30000
+  },
+  "contractAddress": "0x32053a30bb6602A0e623c6d27127795edA5930cd",
+  "matchingDeployedSource": true,
+  "basicPathSuccessful": true,
+  "proofRelativeDirectory": "metricenvelope",
+  "basicDemoRelativeFile": "metricenvelope/basic-demo.json",
+  "nativeSchemaRelativeFile": "metricenvelope/schema-check-sdk.json",
+  "sourceVerificationRelativeFile": "metricenvelope/deployment.json",
+  "localControlledOutputTests": 8,
+  "scope": "One synthetic positive native path; no model accuracy benchmark, external truth authentication or extended edge-case campaign."
+}
